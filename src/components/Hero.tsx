@@ -102,7 +102,7 @@ export const Hero: React.FC = () => {
                 
                 {/* Tasteful editorial portrait placeholder image */}
                 <img
-                  src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80"
+                  src="./about-me.jpg"
                   alt="Editorial portrait placeholder for Gargi Rai"
                   className="w-full h-full object-cover grayscale-[20%] contrast-[105%] group-hover:scale-105 transition-transform duration-700 ease-out"
                 />

@@ -108,7 +108,7 @@ export const About: React.FC = () => {
               <div className="polaroid-frame rounded-sm bg-white transform -rotate-1 hover:rotate-0 transition-transform duration-300">
                 <div className="relative aspect-[4/3] bg-ivory-200 rounded-xs overflow-hidden border border-[#EAE2D5]">
                   <img
-                    src="./about-me.jpg"
+                    src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=80"
                     alt="Study desk with notebook, coffee and code notes"
                     className="w-full h-full object-cover grayscale-[15%] hover:scale-105 transition-transform duration-500"
                   />
